@@ -281,9 +281,3 @@ streamlit run app.py
 | SQL Validation | ❌ | ✅ |
 | SQL Post-processing | ❌ | ✅ |
 | Stronger LLM | ✅ | ✅ Improved |
-
----
-
-# License
-
-This project is released under the MIT License.
